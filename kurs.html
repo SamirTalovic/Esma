@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Manager</title>
+    <link rel="stylesheet" href="kurs.css">
+</head>
+<body>
+
+    <h1>📚 Course Manager</h1>
+
+    <form id="courseForm">
+        <input type="hidden" id="courseId">
+
+        <input type="text" id="title" placeholder="Naziv kursa" required>
+        <input type="text" id="instructor" placeholder="Instruktor" required>
+        <input type="number" id="duration" placeholder="Trajanje (sati)" required>
+
+        <button type="submit">Sačuvaj kurs</button>
+    </form>
+
+    <div id="courses" class="courses"></div>
+
+    <script src="kurs.js"></script>
+</body>
+</html>
